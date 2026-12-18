@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1769e0"><title>You Fast</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="brand">You <b>Fast</b></div><span>Agenda inteligente</span></header>
+<main>
+  <section class="panel">
+    <h1>Seus compromissos</h1>
+    <form id="event-form">
+      <input id="name" placeholder="Nome do compromisso" required>
+      <input id="address" placeholder="Endereço ou local" required>
+      <div class="fields"><input id="date" type="date" required><input id="time" type="time" required></div>
+      <button>Adicionar compromisso</button>
+    </form>
+    <div id="events" class="events"></div>
+  </section>
+  <section class="map-panel">
+    <div class="map-heading"><div><h2>Mapa e rota</h2><p id="map-status">Escolha um compromisso para ver o trajeto.</p></div><button id="locate" class="secondary" type="button">Minha localização</button></div>
+    <div id="map"></div>
+    <div id="route-info" class="route-info">O mapa mostra ruas, bairros e pontos de referência.</div>
+  </section>
+</main>
+<footer>You Fast · Mapa © OpenStreetMap contributors · Estilo Carto</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body></html>

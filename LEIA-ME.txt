@@ -1,0 +1,20 @@
+YOU FAST - PROTOTIPO ATUALIZADO
+
+O mapa agora usa a camada CARTO Voyager sobre dados do OpenStreetMap. Ela tem visual mais próximo de mapas populares: ruas, nomes, bairros, áreas verdes e pontos de referência.
+
+Como usar:
+1. Abra index.html em um servidor local ou publique em hospedagem HTTPS.
+2. Adicione um compromisso com endereço completo, cidade e estado.
+3. Selecione o compromisso.
+4. Clique em Minha localização e permita o acesso ao GPS para desenhar a rota.
+
+Observações:
+- O mapa e as rotas precisam de internet.
+- A rota é de carro e usa o serviço público de demonstração OSRM; não oferece trânsito ao vivo.
+- A busca de endereço usa Nominatim; serviços públicos têm limites de uso.
+- O mapa é inspirado no estilo de mapas populares, não é Google Maps nem usa dados proprietários do Google.
+- Os compromissos ficam salvos apenas neste navegador/dispositivo.
+- Para GPS e instalação PWA fora do computador local, publique em HTTPS.
+- Não coloque informações pessoais sensíveis em uma versão pública.
+
+CORREÇÃO: a camada CARTO foi substituída pelos tiles padrão do OpenStreetMap porque a tela mostrava 'API KEY REQUIRED'. Esta camada não exige chave de API. Se você já publicou o site, substitua os arquivos antigos pelos arquivos deste ZIP e atualize a página com Ctrl+F5.
